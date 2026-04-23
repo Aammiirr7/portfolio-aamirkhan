@@ -25,10 +25,3 @@ server:
       configuration:
         port: 35729
         path: webapp
-builder:
-  customTasks:
-    - name: ui5-tooling-transpile-task
-      afterTask: replaceVersion
-      configuration:
-        debug: true
-        removeConsoleStatements: true
