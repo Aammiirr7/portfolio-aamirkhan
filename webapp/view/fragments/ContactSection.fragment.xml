@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout"
+    xmlns:form="sap.ui.layout.form">
+    
+    <VBox id="contactSection" class="contactSection section">
+        <VBox class="sectionHeader">
+            <Title text="Get In Touch" level="H2" class="sectionTitle"/>
+            <Text text="Let's connect and collaborate" class="sectionSubtitle"/>
+        </VBox>
+        <HBox class="contactContent" wrap="Wrap" justifyContent="Center">
+            
+            <!-- Contact Information -->
+            <Panel class="contactInfoCard" expandable="false">
+                <headerToolbar>
+                    <Toolbar>
+                        <core:Icon src="sap-icon://business-card" class="contactIcon"/>
+                        <Title text="Contact Information" level="H4"/>
+                    </Toolbar>
+                </headerToolbar>
+                <content>
+                    <VBox class="contactInfoContent">
+                        <HBox class="contactItem" alignItems="Center">
+                            <core:Icon src="sap-icon://email" class="contactItemIcon"/>
+                            <VBox>
+                                <Label text="Email" class="contactLabel"/>
+                                <Link text="{portfolio>/profile/email}" href="mailto:{portfolio>/profile/email}" class="contactValue"/>
+                            </VBox>
+                        </HBox>
+                        <HBox class="contactItem" alignItems="Center">
+                            <core:Icon src="sap-icon://iphone" class="contactItemIcon"/>
+                            <VBox>
+                                <Label text="Phone" class="contactLabel"/>
+                                <Text text="{portfolio>/profile/phone}" class="contactValue"/>
+                            </VBox>
+                        </HBox>
+                        <HBox class="contactItem" alignItems="Center">
+                            <core:Icon src="sap-icon://locate-me" class="contactItemIcon"/>
+                            <VBox>
+                                <Label text="Location" class="contactLabel"/>
+                                <Text text="{portfolio>/profile/location}" class="contactValue"/>
+                            </VBox>
+                        </HBox>
+                        <HBox class="contactItem" alignItems="Center">
+                            <core:Icon src="sap-icon://chain-link" class="contactItemIcon"/>
+                            <VBox>
+                                <Label text="LinkedIn" class="contactLabel"/>
+                                <Link text="Connect on LinkedIn" href="{portfolio>/profile/linkedin}" target="_blank" class="contactValue"/>
+                            </VBox>
+                        </HBox>
+                    </VBox>
+                </content>
+            </Panel>
+            
+            <!-- Contact Form -->
+            <Panel class="contactFormCard" expandable="false">
+                <headerToolbar>
+                    <Toolbar>
+                        <core:Icon src="sap-icon://email" class="contactIcon"/>
+                        <Title text="Send a Message" level="H4"/>
+                    </Toolbar>
+                </headerToolbar>
+                <content>
+                    <VBox class="contactFormContent">
+                        <Label text="Name" required="true" class="formLabel"/>
+                        <Input id="contactName" placeholder="Your Name" class="formInput"/>
+                        
+                        <Label text="Email" required="true" class="formLabel"/>
+                        <Input id="contactEmail" placeholder="your.email@example.com" type="Email" class="formInput"/>
+                        
+                        <Label text="Subject" class="formLabel"/>
+                        <Input id="contactSubject" placeholder="Subject" class="formInput"/>
+                        
+                        <Label text="Message" required="true" class="formLabel"/>
+                        <TextArea id="contactMessage" placeholder="Your message..." rows="4" class="formTextArea"/>
+                        
+                        <Button text="Send Message" type="Emphasized" press="onSendMessage" class="sendButton" icon="sap-icon://paper-plane"/>
+                    </VBox>
+                </content>
+            </Panel>
+            
+        </HBox>
+    </VBox>
+    
+</core:FragmentDefinition>

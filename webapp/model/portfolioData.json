@@ -1,0 +1,164 @@
+{
+  "profile": {
+    "name": "Aamir Khan",
+    "title": "Software Engineer | STAR Scholar at SAP Labs",
+    "tagline": "Adaptable Software Engineer with experience in backend optimization and AI-driven enterprise systems. Skilled in solving complex technical challenges while delivering scalable, high-impact solutions in collaborative Agile environments.",
+    "location": "Bengaluru, India",
+    "phone": "+91 7389001231",
+    "email": "aamir.khan01@sap.com",
+    "linkedin": "https://linkedin.com/in/aamirkhan"
+  },
+  "about": {
+    "summary": "Adaptable Software Engineer (STAR Scholar) at SAP Labs, with experience in backend optimization and AI-driven enterprise systems. An active public speaker and leader (Toastmasters VP), skilled in solving complex technical challenges while delivering scalable, high-impact solutions in collaborative Agile environments.",
+    "highlights": [
+      "Backend Optimization Expert",
+      "AI-Driven Enterprise Systems",
+      "Data Analytics & Visualization",
+      "Agile Development Practitioner",
+      "Public Speaker & Team Leader"
+    ]
+  },
+  "skills": {
+    "languages": [
+      { "name": "C++", "level": 85 },
+      { "name": "Java", "level": 90 },
+      { "name": "Python", "level": 90 },
+      { "name": "JavaScript", "level": 80 },
+      { "name": "SQL", "level": 85 },
+      { "name": "Bash", "level": 70 }
+    ],
+    "mlAndDS": [
+      { "name": "TensorFlow", "level": 80 },
+      { "name": "PyTorch", "level": 75 },
+      { "name": "scikit-learn", "level": 85 },
+      { "name": "NumPy", "level": 90 },
+      { "name": "Pandas", "level": 90 }
+    ],
+    "visualization": [
+      { "name": "Matplotlib", "level": 85 },
+      { "name": "Seaborn", "level": 80 },
+      { "name": "PowerBI", "level": 75 },
+      { "name": "Qlik Sense", "level": 70 }
+    ],
+    "tools": [
+      { "name": "SAP BTP Cloud Foundry", "level": 80 },
+      { "name": "S/4HANA", "level": 75 },
+      { "name": "AWS EC2", "level": 80 },
+      { "name": "Docker", "level": 85 },
+      { "name": "Flask", "level": 85 },
+      { "name": "Jenkins", "level": 75 },
+      { "name": "SpringBoot", "level": 85 }
+    ]
+  },
+  "experience": [
+    {
+      "company": "SAP Labs",
+      "location": "Bengaluru",
+      "role": "STAR Scholar - Successfactors Recruiting RCM Team",
+      "duration": "August 2025 - Present",
+      "contributions": [
+        "Engineered a data-driven log optimization framework by mapping code-level hotspots with Global Splunk metrics, reducing daily log footprints from 29,578 to 2,512 entries (91.5% reduction) via a custom-built analytics dashboard.",
+        "Supported the AI Skill Unification process integrating TIH and SIF in Job Profile Builder by resolving bugs across workflows powering AI-driven skill recommendations that accelerate talent sourcing by up to 50%.",
+        "Architected targeted INFO/WARN log reductions achieving a ~60 TB/month decrease in volume; drives a potential cost avoidance of ~€5M monthly (~€60M annually) in enterprise logging and storage infrastructure.",
+        "Standardised primary data products for ODM Compliance by unifying the naming schema across the entire repository; achieved a 20-30% reduction in data cleansing time and accelerated integration cycles by 50%.",
+        "Optimized platform stability and performance by resolving Java SpringBoot bugs, automating test cases via ADFv2, and streamlining the codebase through the decommissioning of legacy feature toggles."
+      ],
+      "icon": "sap-icon://factory"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master of Technology",
+      "major": "Software Engineering",
+      "institution": "Birla Institute of Technology and Science [BITS] Pilani",
+      "duration": "Aug 2025 - Present",
+      "cgpa": "7.5/10.0",
+      "icon": "sap-icon://education"
+    },
+    {
+      "degree": "Bachelor of Technology",
+      "major": "CSE (AI)",
+      "institution": "SSIPMT, Raipur",
+      "duration": "June 2021 - June 2025",
+      "cgpa": "8.5/10.0",
+      "icon": "sap-icon://education"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Real Estate Price Predictor",
+      "description": "Developed & deployed a machine learning-based web application to predict Bangalore real estate prices using advanced regression algorithms.",
+      "technologies": ["Flask", "Python", "HTML/CSS", "JavaScript", "AWS EC2", "Machine Learning"],
+      "impact": "Accurate price predictions for Bangalore real estate market",
+      "github": "https://github.com",
+      "icon": "sap-icon://home"
+    },
+    {
+      "title": "Web Scraping & Sentiment Analysis",
+      "description": "Developed a Python-based web scraping pipeline using BeautifulSoup to extract textual data from web pages and perform sentiment analysis for content insights.",
+      "technologies": ["Python", "BeautifulSoup", "NLP", "Sentiment Analysis"],
+      "impact": "Automated content extraction and sentiment insights generation",
+      "github": "https://github.com",
+      "icon": "sap-icon://database"
+    },
+    {
+      "title": "Log Optimization Dashboard",
+      "description": "Built a custom analytics dashboard mapping code-level hotspots with Global Splunk metrics for enterprise log optimization.",
+      "technologies": ["SAP BTP", "Splunk", "Analytics", "Dashboard"],
+      "impact": "91.5% reduction in daily log footprints, potential €60M annual cost savings",
+      "github": "https://github.com",
+      "icon": "sap-icon://chart-axis"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Google Data Analytics Certification",
+      "type": "Certification",
+      "icon": "sap-icon://official-service"
+    },
+    {
+      "title": "Tableau Certification",
+      "type": "Certification",
+      "icon": "sap-icon://official-service"
+    },
+    {
+      "title": "Qlik Sense Certification",
+      "type": "Certification",
+      "icon": "sap-icon://official-service"
+    },
+    {
+      "title": "Published Technical Articles on GFG Platform",
+      "type": "Publication",
+      "icon": "sap-icon://write-new-document"
+    },
+    {
+      "title": "Solved 430+ DSA Problems on GFG & Leetcode",
+      "type": "Achievement",
+      "icon": "sap-icon://competitor"
+    },
+    {
+      "title": "2nd Position in College Coding Competition",
+      "type": "Award",
+      "icon": "sap-icon://badge"
+    },
+    {
+      "title": "2nd Place - Area-Level International Speech Contest (Toastmasters)",
+      "type": "Award",
+      "icon": "sap-icon://microphone"
+    }
+  ],
+  "leadership": [
+    {
+      "organization": "Toastmasters International",
+      "role": "Vice President Membership",
+      "description": "Co-managed 100+ member Area N2 operations as VP and won 2nd place in the Area-Level International Speech Contest.",
+      "icon": "sap-icon://group"
+    },
+    {
+      "organization": "IEEE",
+      "role": "Project Manager",
+      "description": "Led a 10-member team for improving operations and organizational impact.",
+      "icon": "sap-icon://collaborate"
+    }
+  ]
+}

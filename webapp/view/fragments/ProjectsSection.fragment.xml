@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout">
+    
+    <VBox id="projectsSection" class="projectsSection section">
+        <VBox class="sectionHeader">
+            <Title text="Projects" level="H2" class="sectionTitle"/>
+            <Text text="Featured work and contributions" class="sectionSubtitle"/>
+        </VBox>
+        <HBox class="projectsGrid" wrap="Wrap" justifyContent="Center">
+            
+            <!-- Project 1: Real Estate Price Predictor -->
+            <Panel class="projectCard" expandable="false">
+                <headerToolbar>
+                    <Toolbar>
+                        <core:Icon src="sap-icon://home" class="projectIcon"/>
+                        <Title text="Real Estate Price Predictor" level="H4"/>
+                    </Toolbar>
+                </headerToolbar>
+                <content>
+                    <VBox class="projectContent">
+                        <Text text="Developed and deployed a machine learning-based web application to predict Bangalore real estate prices using advanced regression algorithms." class="projectDescription"/>
+                        <HBox class="techTags" wrap="Wrap">
+                            <ObjectStatus text="Flask" state="Information" class="techTag"/>
+                            <ObjectStatus text="Python" state="Information" class="techTag"/>
+                            <ObjectStatus text="AWS EC2" state="Information" class="techTag"/>
+                            <ObjectStatus text="ML" state="Information" class="techTag"/>
+                        </HBox>
+                        <Text text="Impact: Accurate price predictions for Bangalore real estate" class="projectImpact"/>
+                        <Button text="View on GitHub" icon="sap-icon://action" type="Transparent" class="projectLink"/>
+                    </VBox>
+                </content>
+            </Panel>
+            
+            <!-- Project 2: Web Scraping & Sentiment Analysis -->
+            <Panel class="projectCard" expandable="false">
+                <headerToolbar>
+                    <Toolbar>
+                        <core:Icon src="sap-icon://database" class="projectIcon"/>
+                        <Title text="Web Scraping and Sentiment Analysis" level="H4"/>
+                    </Toolbar>
+                </headerToolbar>
+                <content>
+                    <VBox class="projectContent">
+                        <Text text="Developed a Python-based web scraping pipeline using BeautifulSoup to extract textual data from web pages and perform sentiment analysis." class="projectDescription"/>
+                        <HBox class="techTags" wrap="Wrap">
+                            <ObjectStatus text="Python" state="Information" class="techTag"/>
+                            <ObjectStatus text="BeautifulSoup" state="Information" class="techTag"/>
+                            <ObjectStatus text="NLP" state="Information" class="techTag"/>
+                        </HBox>
+                        <Text text="Impact: Automated content extraction and sentiment insights" class="projectImpact"/>
+                        <Button text="View on GitHub" icon="sap-icon://action" type="Transparent" class="projectLink"/>
+                    </VBox>
+                </content>
+            </Panel>
+            
+            <!-- Project 3: Log Optimization Dashboard -->
+            <Panel class="projectCard" expandable="false">
+                <headerToolbar>
+                    <Toolbar>
+                        <core:Icon src="sap-icon://chart-axis" class="projectIcon"/>
+                        <Title text="Log Optimization Dashboard" level="H4"/>
+                    </Toolbar>
+                </headerToolbar>
+                <content>
+                    <VBox class="projectContent">
+                        <Text text="Built a custom analytics dashboard mapping code-level hotspots with Global Splunk metrics for enterprise log optimization at SAP." class="projectDescription"/>
+                        <HBox class="techTags" wrap="Wrap">
+                            <ObjectStatus text="SAP BTP" state="Information" class="techTag"/>
+                            <ObjectStatus text="Splunk" state="Information" class="techTag"/>
+                            <ObjectStatus text="Analytics" state="Information" class="techTag"/>
+                        </HBox>
+                        <Text text="Impact: 91.5% reduction in logs, potential €60M annual savings" class="projectImpact"/>
+                        <Button text="View Dashboard" icon="sap-icon://action" type="Transparent" class="projectLink"/>
+                    </VBox>
+                </content>
+            </Panel>
+            
+        </HBox>
+    </VBox>
+    
+</core:FragmentDefinition>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <title>Aamir Khan | Software Engineer Portfolio</title>
+    <meta name="description" content="Portfolio website of Aamir Khan - Software Engineer at SAP Labs, specializing in backend optimization and AI-driven enterprise systems.">
+    <meta name="author" content="Aamir Khan">
+    <meta name="keywords" content="Aamir Khan, Software Engineer, SAP Labs, Portfolio, Data Science, AI, Machine Learning">
+    
+    <style>
+        html, body, body > div, #container, #container-uiarea {
+            height: 100%;
+        }
+        
+        /* Loading Spinner */
+        .app-loading {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #1a365d 0%, #2d5a87 50%, #0a6ed1 100%);
+            z-index: 9999;
+        }
+        
+        .app-loading-spinner {
+            width: 60px;
+            height: 60px;
+            border: 4px solid rgba(255, 255, 255, 0.3);
+            border-top: 4px solid #ffffff;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .app-loading-text {
+            color: #ffffff;
+            font-family: "72", Arial, sans-serif;
+            font-size: 1.2rem;
+            margin-top: 20px;
+            text-align: center;
+        }
+        
+        .app-loading-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    </style>
+    
+    <!-- SAP UI5 Bootstrap from CDN -->
+    <script
+        id="sap-ui-bootstrap"
+        src="https://openui5.hana.ondemand.com/resources/sap-ui-core.js"
+        data-sap-ui-theme="sap_horizon"
+        data-sap-ui-resourceroots='{"portfolio.aamirkhan": "./"}'
+        data-sap-ui-compatVersion="edge"
+        data-sap-ui-async="true"
+        data-sap-ui-frameOptions="trusted"
+        data-sap-ui-preload="async"
+        data-sap-ui-libs="sap.m"
+        data-sap-ui-oninit="module:sap/ui/core/ComponentSupport">
+    </script>
+</head>
+<body class="sapUiBody sapUiSizeCompact" id="content">
+    
+    <!-- Loading Screen -->
+    <div class="app-loading" id="appLoading">
+        <div class="app-loading-container">
+            <div class="app-loading-spinner"></div>
+            <div class="app-loading-text">Loading Portfolio...</div>
+        </div>
+    </div>
+    
+    <!-- SAP UI5 Component Container -->
+    <div 
+        data-sap-ui-component 
+        data-name="portfolio.aamirkhan" 
+        data-id="container" 
+        data-settings='{"id" : "portfolio.aamirkhan"}'
+        data-handle-validation="true">
+    </div>
+    
+    <script>
+        // Hide loading screen when app is ready
+        sap.ui.getCore().attachInit(function() {
+            setTimeout(function() {
+                var loadingScreen = document.getElementById('appLoading');
+                if (loadingScreen) {
+                    loadingScreen.style.opacity = '0';
+                    loadingScreen.style.transition = 'opacity 0.5s ease';
+                    setTimeout(function() {
+                        loadingScreen.style.display = 'none';
+                    }, 500);
+                }
+            }, 1000);
+        });
+    </script>
+    
+</body>
+</html>

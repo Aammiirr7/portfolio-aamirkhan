@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mvc:View
+    controllerName="portfolio.aamirkhan.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout"
+    xmlns:core="sap.ui.core">
+    
+    <Page id="mainPage" showHeader="false" enableScrolling="true" class="portfolioPage">
+        <customHeader>
+            <Bar class="navBar">
+                <contentLeft>
+                    <Title text="AK" class="navLogo"/>
+                </contentLeft>
+                <contentRight>
+                    <Button text="About" press="onNavClick" class="navButton" type="Transparent">
+                        <customData><core:CustomData key="section" value="aboutSection"/></customData>
+                    </Button>
+                    <Button text="Skills" press="onNavClick" class="navButton" type="Transparent">
+                        <customData><core:CustomData key="section" value="skillsSection"/></customData>
+                    </Button>
+                    <Button text="Projects" press="onNavClick" class="navButton" type="Transparent">
+                        <customData><core:CustomData key="section" value="projectsSection"/></customData>
+                    </Button>
+                    <Button text="Experience" press="onNavClick" class="navButton" type="Transparent">
+                        <customData><core:CustomData key="section" value="experienceSection"/></customData>
+                    </Button>
+                    <Button text="Contact" press="onNavClick" class="navButton" type="Transparent">
+                        <customData><core:CustomData key="section" value="contactSection"/></customData>
+                    </Button>
+                </contentRight>
+            </Bar>
+        </customHeader>
+        
+        <content>
+            <VBox width="100%" class="mainContent">
+                <core:Fragment fragmentName="portfolio.aamirkhan.view.fragments.HeroSection" type="XML"/>
+                <core:Fragment fragmentName="portfolio.aamirkhan.view.fragments.AboutSection" type="XML"/>
+                <core:Fragment fragmentName="portfolio.aamirkhan.view.fragments.SkillsSection" type="XML"/>
+                <core:Fragment fragmentName="portfolio.aamirkhan.view.fragments.ProjectsSection" type="XML"/>
+                <core:Fragment fragmentName="portfolio.aamirkhan.view.fragments.ExperienceSection" type="XML"/>
+                <core:Fragment fragmentName="portfolio.aamirkhan.view.fragments.EducationSection" type="XML"/>
+                <core:Fragment fragmentName="portfolio.aamirkhan.view.fragments.AchievementsSection" type="XML"/>
+                <core:Fragment fragmentName="portfolio.aamirkhan.view.fragments.ContactSection" type="XML"/>
+            </VBox>
+        </content>
+        
+        <footer>
+            <Bar class="footerBar">
+                <contentMiddle>
+                    <Text text="© 2025 Aamir Khan. Built with SAP UI5" class="footerText"/>
+                </contentMiddle>
+            </Bar>
+        </footer>
+    </Page>
+</mvc:View>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout">
+    
+    <VBox id="experienceSection" class="experienceSection section">
+        <VBox class="sectionHeader">
+            <Title text="Work Experience" level="H2" class="sectionTitle"/>
+            <Text text="My professional journey" class="sectionSubtitle"/>
+        </VBox>
+        <VBox class="experienceTimeline">
+            
+            <!-- SAP Labs Experience -->
+            <Panel class="experienceCard" expandable="false">
+                <headerToolbar>
+                    <Toolbar>
+                        <core:Icon src="sap-icon://factory" class="expIcon"/>
+                        <VBox>
+                            <Title text="STAR Scholar - Successfactors Recruiting RCM Team" level="H4"/>
+                            <Label text="SAP Labs, Bengaluru" class="companyName"/>
+                        </VBox>
+                        <ToolbarSpacer/>
+                        <ObjectStatus text="August 2025 - Present" state="Success" class="duration"/>
+                    </Toolbar>
+                </headerToolbar>
+                <content>
+                    <VBox class="experienceContent">
+                        <HBox class="expItem">
+                            <core:Icon src="sap-icon://accept" class="bulletIcon"/>
+                            <Text text="Engineered a data-driven log optimization framework by mapping code-level hotspots with Global Splunk metrics, reducing daily log footprints from 29,578 to 2,512 entries (91.5% reduction) via a custom-built analytics dashboard."/>
+                        </HBox>
+                        <HBox class="expItem">
+                            <core:Icon src="sap-icon://accept" class="bulletIcon"/>
+                            <Text text="Supported the AI Skill Unification process integrating TIH and SIF in Job Profile Builder by resolving bugs across workflows powering AI-driven skill recommendations that accelerate talent sourcing by up to 50%."/>
+                        </HBox>
+                        <HBox class="expItem">
+                            <core:Icon src="sap-icon://accept" class="bulletIcon"/>
+                            <Text text="Architected targeted INFO/WARN log reductions achieving a ~60 TB/month decrease in volume; drives a potential cost avoidance of ~€5M monthly (~€60M annually) in enterprise logging and storage infrastructure."/>
+                        </HBox>
+                        <HBox class="expItem">
+                            <core:Icon src="sap-icon://accept" class="bulletIcon"/>
+                            <Text text="Standardised primary data products for ODM Compliance by unifying the naming schema across the entire repository; achieved a 20-30% reduction in data cleansing time and accelerated integration cycles by 50%."/>
+                        </HBox>
+                        <HBox class="expItem">
+                            <core:Icon src="sap-icon://accept" class="bulletIcon"/>
+                            <Text text="Optimized platform stability and performance by resolving Java SpringBoot bugs, automating test cases via ADFv2, and streamlining the codebase through the decommissioning of legacy feature toggles."/>
+                        </HBox>
+                    </VBox>
+                </content>
+            </Panel>
+            
+        </VBox>
+    </VBox>
+    
+</core:FragmentDefinition>

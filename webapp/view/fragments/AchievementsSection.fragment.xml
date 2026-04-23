@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout">
+    
+    <VBox id="achievementsSection" class="achievementsSection section">
+        <VBox class="sectionHeader">
+            <Title text="Achievements and Certifications" level="H2" class="sectionTitle"/>
+            <Text text="Recognition and credentials" class="sectionSubtitle"/>
+        </VBox>
+        <HBox class="achievementsGrid" wrap="Wrap" justifyContent="Center">
+            
+            <!-- Certifications -->
+            <Panel class="achievementCard" expandable="false">
+                <headerToolbar>
+                    <Toolbar>
+                        <core:Icon src="sap-icon://official-service" class="achIcon"/>
+                        <Title text="Certifications" level="H4"/>
+                    </Toolbar>
+                </headerToolbar>
+                <content>
+                    <VBox class="achievementContent">
+                        <HBox class="achItem">
+                            <core:Icon src="sap-icon://accept" class="checkIcon"/>
+                            <Text text="Google Data Analytics Certification"/>
+                        </HBox>
+                        <HBox class="achItem">
+                            <core:Icon src="sap-icon://accept" class="checkIcon"/>
+                            <Text text="Tableau Certification"/>
+                        </HBox>
+                        <HBox class="achItem">
+                            <core:Icon src="sap-icon://accept" class="checkIcon"/>
+                            <Text text="Qlik Sense Certification"/>
+                        </HBox>
+                    </VBox>
+                </content>
+            </Panel>
+            
+            <!-- Technical Achievements -->
+            <Panel class="achievementCard" expandable="false">
+                <headerToolbar>
+                    <Toolbar>
+                        <core:Icon src="sap-icon://competitor" class="achIcon"/>
+                        <Title text="Technical Achievements" level="H4"/>
+                    </Toolbar>
+                </headerToolbar>
+                <content>
+                    <VBox class="achievementContent">
+                        <HBox class="achItem">
+                            <core:Icon src="sap-icon://accept" class="checkIcon"/>
+                            <Text text="Published technical Articles on GFG Platform"/>
+                        </HBox>
+                        <HBox class="achItem">
+                            <core:Icon src="sap-icon://accept" class="checkIcon"/>
+                            <Text text="Solved 430+ DSA Problems on GFG and Leetcode"/>
+                        </HBox>
+                        <HBox class="achItem">
+                            <core:Icon src="sap-icon://accept" class="checkIcon"/>
+                            <Text text="2nd Position in College Coding Competition"/>
+                        </HBox>
+                    </VBox>
+                </content>
+            </Panel>
+            
+            <!-- Leadership -->
+            <Panel class="achievementCard" expandable="false">
+                <headerToolbar>
+                    <Toolbar>
+                        <core:Icon src="sap-icon://group" class="achIcon"/>
+                        <Title text="Leadership Roles" level="H4"/>
+                    </Toolbar>
+                </headerToolbar>
+                <content>
+                    <VBox class="achievementContent">
+                        <HBox class="achItem">
+                            <core:Icon src="sap-icon://accept" class="checkIcon"/>
+                            <VBox>
+                                <Text text="Vice President Membership - Toastmasters International"/>
+                                <Label text="Co-managed 100+ member Area N2 operations" class="achDetail"/>
+                            </VBox>
+                        </HBox>
+                        <HBox class="achItem">
+                            <core:Icon src="sap-icon://accept" class="checkIcon"/>
+                            <VBox>
+                                <Text text="Project Manager - IEEE"/>
+                                <Label text="Led a 10-member team for organizational impact" class="achDetail"/>
+                            </VBox>
+                        </HBox>
+                        <HBox class="achItem">
+                            <core:Icon src="sap-icon://trophy" class="checkIcon"/>
+                            <Text text="2nd Place - Area-Level International Speech Contest"/>
+                        </HBox>
+                    </VBox>
+                </content>
+            </Panel>
+            
+        </HBox>
+    </VBox>
+    
+</core:FragmentDefinition>

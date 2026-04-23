@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout">
+    
+    <VBox id="educationSection" class="educationSection section">
+        <VBox class="sectionHeader">
+            <Title text="Education" level="H2" class="sectionTitle"/>
+            <Text text="Academic background" class="sectionSubtitle"/>
+        </VBox>
+        <HBox class="educationGrid" wrap="Wrap" justifyContent="Center">
+            
+            <!-- MTech BITS Pilani -->
+            <Panel class="educationCard" expandable="false">
+                <headerToolbar>
+                    <Toolbar>
+                        <core:Icon src="sap-icon://education" class="eduIcon"/>
+                        <Title text="Master of Technology" level="H4"/>
+                    </Toolbar>
+                </headerToolbar>
+                <content>
+                    <VBox class="educationContent">
+                        <Label text="Software Engineering" class="major"/>
+                        <Text text="Birla Institute of Technology and Science [BITS] Pilani" class="institution"/>
+                        <HBox class="eduDetails">
+                            <ObjectStatus text="Aug 2025 - Present" icon="sap-icon://calendar" state="Success"/>
+                            <ObjectStatus text="CGPA: 7.5/10.0" icon="sap-icon://performance" state="Information"/>
+                        </HBox>
+                    </VBox>
+                </content>
+            </Panel>
+            
+            <!-- BTech SSIPMT -->
+            <Panel class="educationCard" expandable="false">
+                <headerToolbar>
+                    <Toolbar>
+                        <core:Icon src="sap-icon://education" class="eduIcon"/>
+                        <Title text="Bachelor of Technology" level="H4"/>
+                    </Toolbar>
+                </headerToolbar>
+                <content>
+                    <VBox class="educationContent">
+                        <Label text="CSE (Artificial Intelligence)" class="major"/>
+                        <Text text="SSIPMT, Raipur" class="institution"/>
+                        <HBox class="eduDetails">
+                            <ObjectStatus text="June 2021 - June 2025" icon="sap-icon://calendar" state="Success"/>
+                            <ObjectStatus text="CGPA: 8.5/10.0" icon="sap-icon://performance" state="Information"/>
+                        </HBox>
+                    </VBox>
+                </content>
+            </Panel>
+            
+        </HBox>
+    </VBox>
+    
+</core:FragmentDefinition>

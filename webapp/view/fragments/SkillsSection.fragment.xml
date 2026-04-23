@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout">
+    
+    <VBox id="skillsSection" class="skillsSection section">
+        <VBox class="sectionHeader">
+            <Title text="Technical Skills" level="H2" class="sectionTitle"/>
+            <Text text="Technologies and tools I work with" class="sectionSubtitle"/>
+        </VBox>
+        <HBox class="skillsContent" wrap="Wrap" justifyContent="Center">
+            
+            <!-- Programming Languages -->
+            <Panel class="skillCard" expandable="false">
+                <headerToolbar>
+                    <Toolbar>
+                        <core:Icon src="sap-icon://syntax" class="cardIcon"/>
+                        <Title text="Programming Languages" level="H4"/>
+                    </Toolbar>
+                </headerToolbar>
+                <content>
+                    <VBox class="skillCardContent">
+                        <HBox class="skillItem"><Label text="C++" class="skillName"/><ProgressIndicator percentValue="85" displayValue="85%" state="Success"/></HBox>
+                        <HBox class="skillItem"><Label text="Java" class="skillName"/><ProgressIndicator percentValue="90" displayValue="90%" state="Success"/></HBox>
+                        <HBox class="skillItem"><Label text="Python" class="skillName"/><ProgressIndicator percentValue="90" displayValue="90%" state="Success"/></HBox>
+                        <HBox class="skillItem"><Label text="JavaScript" class="skillName"/><ProgressIndicator percentValue="80" displayValue="80%" state="Success"/></HBox>
+                        <HBox class="skillItem"><Label text="SQL" class="skillName"/><ProgressIndicator percentValue="85" displayValue="85%" state="Success"/></HBox>
+                        <HBox class="skillItem"><Label text="Bash" class="skillName"/><ProgressIndicator percentValue="70" displayValue="70%" state="Warning"/></HBox>
+                    </VBox>
+                </content>
+            </Panel>
+            
+            <!-- ML & Data Science -->
+            <Panel class="skillCard" expandable="false">
+                <headerToolbar>
+                    <Toolbar>
+                        <core:Icon src="sap-icon://machine" class="cardIcon"/>
+                        <Title text="ML and Data Science" level="H4"/>
+                    </Toolbar>
+                </headerToolbar>
+                <content>
+                    <VBox class="skillCardContent">
+                        <HBox class="skillItem"><Label text="TensorFlow" class="skillName"/><ProgressIndicator percentValue="80" displayValue="80%" state="Success"/></HBox>
+                        <HBox class="skillItem"><Label text="PyTorch" class="skillName"/><ProgressIndicator percentValue="75" displayValue="75%" state="Success"/></HBox>
+                        <HBox class="skillItem"><Label text="scikit-learn" class="skillName"/><ProgressIndicator percentValue="85" displayValue="85%" state="Success"/></HBox>
+                        <HBox class="skillItem"><Label text="NumPy" class="skillName"/><ProgressIndicator percentValue="90" displayValue="90%" state="Success"/></HBox>
+                        <HBox class="skillItem"><Label text="Pandas" class="skillName"/><ProgressIndicator percentValue="90" displayValue="90%" state="Success"/></HBox>
+                    </VBox>
+                </content>
+            </Panel>
+            
+            <!-- Data Visualization -->
+            <Panel class="skillCard" expandable="false">
+                <headerToolbar>
+                    <Toolbar>
+                        <core:Icon src="sap-icon://pie-chart" class="cardIcon"/>
+                        <Title text="Data Visualization" level="H4"/>
+                    </Toolbar>
+                </headerToolbar>
+                <content>
+                    <VBox class="skillCardContent">
+                        <HBox class="skillItem"><Label text="Matplotlib" class="skillName"/><ProgressIndicator percentValue="85" displayValue="85%" state="Success"/></HBox>
+                        <HBox class="skillItem"><Label text="Seaborn" class="skillName"/><ProgressIndicator percentValue="80" displayValue="80%" state="Success"/></HBox>
+                        <HBox class="skillItem"><Label text="PowerBI" class="skillName"/><ProgressIndicator percentValue="75" displayValue="75%" state="Success"/></HBox>
+                        <HBox class="skillItem"><Label text="Qlik Sense" class="skillName"/><ProgressIndicator percentValue="70" displayValue="70%" state="Warning"/></HBox>
+                    </VBox>
+                </content>
+            </Panel>
+            
+            <!-- Tools & Platforms -->
+            <Panel class="skillCard" expandable="false">
+                <headerToolbar>
+                    <Toolbar>
+                        <core:Icon src="sap-icon://wrench" class="cardIcon"/>
+                        <Title text="Tools and Platforms" level="H4"/>
+                    </Toolbar>
+                </headerToolbar>
+                <content>
+                    <VBox class="skillCardContent">
+                        <HBox class="skillItem"><Label text="SAP BTP" class="skillName"/><ProgressIndicator percentValue="80" displayValue="80%" state="Success"/></HBox>
+                        <HBox class="skillItem"><Label text="AWS EC2" class="skillName"/><ProgressIndicator percentValue="80" displayValue="80%" state="Success"/></HBox>
+                        <HBox class="skillItem"><Label text="Docker" class="skillName"/><ProgressIndicator percentValue="85" displayValue="85%" state="Success"/></HBox>
+                        <HBox class="skillItem"><Label text="SpringBoot" class="skillName"/><ProgressIndicator percentValue="85" displayValue="85%" state="Success"/></HBox>
+                        <HBox class="skillItem"><Label text="Jenkins" class="skillName"/><ProgressIndicator percentValue="75" displayValue="75%" state="Success"/></HBox>
+                    </VBox>
+                </content>
+            </Panel>
+            
+        </HBox>
+    </VBox>
+    
+</core:FragmentDefinition>

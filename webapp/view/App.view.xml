@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mvc:View
+    controllerName="portfolio.aamirkhan.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    displayBlock="true">
+    <App id="appContainer" class="portfolioApp">
+        <!-- Pages will be added by router -->
+    </App>
+</mvc:View>
